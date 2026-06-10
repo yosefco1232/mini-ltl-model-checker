@@ -1,0 +1,18 @@
+states:
+s0
+s1
+s2
+
+transitions:
+s0 s1
+s1 s2
+s2 s2
+
+labels:
+s1 request
+
+property:
+request U grant
+
+start:
+s0
